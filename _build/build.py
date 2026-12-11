@@ -70,6 +70,10 @@ GALLERY_PHOTOS = [
     ("sprinter-front-angle", 1125, 844, 1125, "Mercedes Sprinter camper van after a full exterior detail by Sudz Up Detailing in Hartford, WI", "Front Angle", "after"),
     ("sprinter-rear-angle", 1125, 844, 1125, "Rear of a Mercedes Sprinter washed and polished by Sudz Up Detailing, Hartford WI", "Rear Angle", "after"),
     ("sprinter-side-rear", 1125, 844, 1125, "Passenger side of a Mercedes Sprinter camper van after an exterior detail in Hartford, WI", "Passenger Side", "after"),
+    ("challenger-front-wide", 1125, 844, 1125, "Black Dodge Challenger R/T with a glossy hood after a detail at the Sudz Up Detailing shop in Hartford, WI", "Front View", "after"),
+    ("challenger-front-angle", 1125, 844, 1125, "Front three-quarter view of a detailed black Dodge Challenger R/T, Hartford WI", "Front Angle", "after"),
+    ("challenger-rear-angle", 1125, 844, 1125, "Rear of a black Dodge Challenger R/T with mirror-like paint after detailing in Hartford, WI", "Rear Angle", "after"),
+    ("challenger-rear-quarter", 1125, 844, 1125, "Driver-side rear quarter of a black Dodge Challenger R/T detailed by Sudz Up Detailing, Hartford WI", "Rear Quarter", "after"),
 ]
 
 # (name, quote, short context label)
@@ -130,6 +134,9 @@ GALLERY_VIDEOS = [
     ("06", "Interior and Exterior Detail on a Ford F-250 — Hartford, WI",
      "A Ford F-250 Super Duty being detailed by Sudz Up Detailing: the cleaned interior, then hand washing the exterior with a wash mitt.",
      "PT1M8S", 540, 960, "F-250 interior and wash"),
+    ("07", "Black Dodge Challenger R/T Walkaround — Sudz Up Detailing",
+     "A walkaround of a black Dodge Challenger R/T after a detail by Sudz Up Detailing of Hartford, Wisconsin, showing the glossy finish from front to rear.",
+     "PT28S", 540, 960, "Challenger R/T walkaround"),
 ]
 
 SITE  = "https://sudzupdetail.com"
